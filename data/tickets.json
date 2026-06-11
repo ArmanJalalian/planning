@@ -1,0 +1,92 @@
+[
+  {
+      "id" : "5f576f767f2ba92de6459782",
+      "location_id" : "5dde3fec97b7a361bf114575",
+      "amount_requested" : 1,
+      "bearers_shoulder" : false,
+      "gender_preference" : "",
+      "datetime_start" : "2020-09-10T08:49:00.000Z",
+      "datetime_end" : "2020-09-10T12:30:00.000Z"
+  },
+  {
+      "id" : "5f54c9664b4fa944e6270075",
+      "location_id" : "5dde3fec97b7a361bf114575",
+      "amount_requested" : 2,
+      "datetime_start" : "2020-09-10T09:41:00.000Z",
+      "datetime_end" : "2020-09-10T12:15:00.000Z",
+      "bearers_shoulder" : false,
+      "gender_preference" : ""
+  },
+  {
+      "id" : "5f5603774c514d0bb02ff2c6",
+      "location_id" : "58bfd895f76e30d8020041a7",
+      "amount_requested" : 4,
+      "datetime_start" : "2020-09-10T10:44:00.000Z",
+      "datetime_end" : "2020-09-10T13:00:00.000Z",
+      "bearers_shoulder" : false,
+      "gender_preference" : ""
+  },
+  {
+      "id" : "5f56138bc4c32b7028472ef5",
+      "location_id" : "58bfd895f76e30d8020041a7",
+      "amount_requested" : 4,
+      "bearers_shoulder" : false,
+      "gender_preference" : "male",
+      "datetime_start" : "2020-09-10T11:59:00.000Z",
+      "datetime_end" : "2020-09-10T16:30:00.000Z"
+  },
+  {
+      "id" : "5f5628f7976cae4f740a9665",
+      "location_id" : "5dde3fec97b7a361bf114575",
+      "amount_requested" : 1,
+      "datetime_start" : "2020-09-10T17:08:00.000Z",
+      "datetime_end" : "2020-09-10T22:00:00.000Z",
+      "bearers_shoulder" : false,
+      "gender_preference" : ""
+  },
+  {
+      "id" : "5f53a46b3d257a4fab4aef33",
+      "amount_requested" : 1,
+      "bearers_shoulder" : false,
+      "gender_preference" : "female",
+      "location_id" : "58bfd895f76e30d8020041a7",
+      "datetime_start" : "2020-09-11T08:59:00.000Z",
+      "datetime_end" : "2020-09-11T13:30:00.000Z"
+  },
+  {
+      "id" : "5f563f9e3baac6691a324cc3",
+      "amount_requested" : 3,
+      "bearers_shoulder" : false,
+      "gender_preference" : "",
+      "location_id" : "58bfd91af76e30d4020041a7",
+      "datetime_start" : "2020-09-11T09:13:00.000Z",
+      "datetime_end" : "2020-09-11T12:45:00.000Z"
+  },
+  {
+      "id" : "5f5647e3e7745f1a1b109d54",
+      "amount_requested" : 6,
+      "bearers_shoulder" : true,
+      "gender_preference" : "male",
+      "location_id" : "58bfd895f76e30d8020041a7",
+      "datetime_start" : "2020-09-11T08:07:00.000Z",
+      "datetime_end" : "2020-09-11T12:15:00.000Z"
+  },
+  {
+      "id" : "5f5699b95750ad734a2178e3",
+      "amount_requested" : 4,
+      "bearers_shoulder" : false,
+      "gender_preference" : "male",
+      "location_id" : "58bfd95cf76e30eb020041a7",
+      "datetime_start" : "2020-09-11T09:44:00.000Z",
+      "datetime_end" : "2020-09-11T13:00:00.000Z"
+  },
+  {
+      "id" : "5f57343c00340472c3023226",
+      "amount_requested" : 6,
+      "bearers_shoulder" : true,
+      "gender_preference" : "",
+      "location_id" : "58bfd91af76e30d4020041a7",
+      "datetime_start" : "2020-09-11T10:45:00.000Z",
+      "datetime_end" : "2020-09-11T15:15:00.000Z"
+  }
+]
